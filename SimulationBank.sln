@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimulationBank", "SimulationBank.csproj", "{9297DBE6-1FA8-435A-821D-E1E74B583DAA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9297DBE6-1FA8-435A-821D-E1E74B583DAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9297DBE6-1FA8-435A-821D-E1E74B583DAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9297DBE6-1FA8-435A-821D-E1E74B583DAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9297DBE6-1FA8-435A-821D-E1E74B583DAA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3AFFAA7-D5E7-4353-908C-F3D54F4D4261}
+	EndGlobalSection
+EndGlobal
